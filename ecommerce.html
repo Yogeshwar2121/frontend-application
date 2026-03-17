@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaStore | All-in-One</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ecommerce.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">MEGA<span>STORE</span></h1>
+            <div class="cart-box">Cart: <span id="cart-count">0</span></div>
+        </div>
+    </nav>
+
+    <header class="category-filter">
+        <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+        <button class="filter-btn" onclick="filterProducts('electronics')">Electronics</button>
+        <button class="filter-btn" onclick="filterProducts('clothes')">Clothes</button>
+        <button class="filter-btn" onclick="filterProducts('appliances')">Appliances</button>
+    </header>
+
+    <main class="container">
+        <div class="product-grid" id="product-display">
+            </div>
+    </main>
+
+    <script src="ecommerce.js"></script>
+</body>
+</html>
